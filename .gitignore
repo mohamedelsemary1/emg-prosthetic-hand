@@ -1,0 +1,14 @@
+.DS_Store
+._*
+.env
+.env.*
+*.pem
+*.key
+build/
+slprj/
+*.slxc
+*.asv
+*.mat
+recordings/
+participant-data/
+assessment/
